@@ -1,0 +1,39 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Q6_1,1a_1
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,Enter the name of the student associated with the test problems. - Student 1,Ability to apply and perform a mathematical analysis. - Student 1
+"{""ImportId"":""startDate"",""timeZone"":""America/Denver""}","{""ImportId"":""endDate"",""timeZone"":""America/Denver""}","{""ImportId"":""status""}","{""ImportId"":""ipAddress""}","{""ImportId"":""progress""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""recordedDate"",""timeZone"":""America/Denver""}","{""ImportId"":""_recordId""}","{""ImportId"":""recipientLastName""}","{""ImportId"":""recipientFirstName""}","{""ImportId"":""recipientEmail""}","{""ImportId"":""externalDataReference""}","{""ImportId"":""locationLatitude""}","{""ImportId"":""locationLongitude""}","{""ImportId"":""distributionChannel""}","{""ImportId"":""userLanguage""}","{""ImportId"":""QID6_1""}","{""ImportId"":""QID3_1""}"
+2024-07-16 12:55:12,2024-07-16 12:55:59,IP Address,139.78.244.32,100,47,True,2024-07-16 12:56:00,R_7t98WoUNaGq4CRy,,,,,36.1021,-97.0636,anonymous,EN,Jordan Andrews,4 - Exemplary
+2024-07-16 12:56:03,2024-07-16 12:56:24,IP Address,139.78.244.32,100,20,True,2024-07-16 12:56:25,R_6kBNcumTvDYoZRy,,,,,36.1021,-97.0636,anonymous,EN,Brent Bertaux,2 - Developing
+2024-07-16 12:56:28,2024-07-16 12:56:57,IP Address,139.78.244.32,100,28,True,2024-07-16 12:56:58,R_3ANe5oY2xcfBHRO,,,,,36.1021,-97.0636,anonymous,EN,Kyle Bowser,1 - Beginning
+2024-07-16 12:57:24,2024-07-16 12:57:49,IP Address,139.78.244.32,100,25,True,2024-07-16 12:57:50,R_7IRBNkolH9nQ8GN,,,,,36.1021,-97.0636,anonymous,EN,Tyler Bushyhead,1 - Beginning
+2024-07-16 12:57:51,2024-07-16 12:58:14,IP Address,139.78.244.32,100,23,True,2024-07-16 12:58:15,R_3ExWd2CR3kByJ1V,,,,,36.1021,-97.0636,anonymous,EN,Connor Collins,1 - Beginning
+2024-07-16 12:58:24,2024-07-16 12:58:45,IP Address,139.78.244.32,100,21,True,2024-07-16 12:58:46,R_51QllZ0dSouHSMP,,,,,36.1021,-97.0636,anonymous,EN,Tyler Curtis,3 - Proficient
+2024-07-16 12:58:47,2024-07-16 12:59:10,IP Address,139.78.244.32,100,23,True,2024-07-16 12:59:11,R_7zBL0Mpypq7JRlw,,,,,36.1021,-97.0636,anonymous,EN,AJ Duncan,1 - Beginning
+2024-07-16 12:59:15,2024-07-16 12:59:42,IP Address,139.78.244.32,100,26,True,2024-07-16 12:59:43,R_7VwQMEtm2GiSkX2,,,,,36.1021,-97.0636,anonymous,EN,Curtis Fodor,3 - Proficient
+2024-07-16 12:59:45,2024-07-16 13:00:01,IP Address,139.78.244.32,100,15,True,2024-07-16 13:00:01,R_70ZRnzBrXbPGpVN,,,,,36.1021,-97.0636,anonymous,EN,Joey Goller,1 - Beginning
+2024-07-16 13:00:03,2024-07-16 13:00:24,IP Address,139.78.244.32,100,21,True,2024-07-16 13:00:24,R_6v1jXEIrTu5Iw2B,,,,,36.1021,-97.0636,anonymous,EN,Carsten Logan,3 - Proficient
+2024-07-16 13:00:26,2024-07-16 13:00:46,IP Address,139.78.244.32,100,20,True,2024-07-16 13:00:46,R_6h0kLNgXhrJGIKk,,,,,36.1021,-97.0636,anonymous,EN,Karsen Madole,3 - Proficient
+2024-07-16 13:00:50,2024-07-16 13:01:10,IP Address,139.78.244.32,100,19,True,2024-07-16 13:01:10,R_3TBH6JzXglFcoXT,,,,,36.1021,-97.0636,anonymous,EN,Katilynn Mar,2 - Developing
+2024-07-16 13:01:12,2024-07-16 13:01:35,IP Address,139.78.244.32,100,22,True,2024-07-16 13:01:35,R_3pu4C4x5xCqSt7S,,,,,36.1021,-97.0636,anonymous,EN,Tyris McCormick,2 - Developing
+2024-07-16 13:01:42,2024-07-16 13:02:09,IP Address,139.78.244.32,100,26,True,2024-07-16 13:02:09,R_7QmTLKbHryoMyxO,,,,,36.1021,-97.0636,anonymous,EN,McBrian Miye,4 - Exemplary
+2024-07-16 13:02:13,2024-07-16 13:02:27,IP Address,139.78.244.32,100,13,True,2024-07-16 13:02:27,R_5hDtjNAGNMyJTvX,,,,,36.1021,-97.0636,anonymous,EN,Sam Myers,2 - Developing
+2024-07-16 13:02:33,2024-07-16 13:02:52,IP Address,139.78.244.32,100,19,True,2024-07-16 13:02:53,R_5zFOlDlSZmhNSrD,,,,,36.1021,-97.0636,anonymous,EN,Amelia Neumeyer,1 - Beginning
+2024-07-16 13:02:57,2024-07-16 13:03:11,IP Address,139.78.244.32,100,14,True,2024-07-16 13:03:12,R_1xhC0JwbpV9BzB7,,,,,36.1021,-97.0636,anonymous,EN,Zachary Oyer,1 - Beginning
+2024-07-16 13:03:16,2024-07-16 13:03:41,IP Address,139.78.244.32,100,24,True,2024-07-16 13:03:41,R_5sTkwiHzBEyDcls,,,,,36.1021,-97.0636,anonymous,EN,Hagen Patterson,2 - Developing
+2024-07-16 13:03:46,2024-07-16 13:04:06,IP Address,139.78.244.32,100,20,True,2024-07-16 13:04:07,R_52V24ht8CUXzcln,,,,,36.1021,-97.0636,anonymous,EN,Benjamin Pons,1 - Beginning
+2024-07-16 13:04:10,2024-07-16 13:04:25,IP Address,139.78.244.32,100,15,True,2024-07-16 13:04:26,R_7egL1deSmTc5ntC,,,,,36.1021,-97.0636,anonymous,EN,Morgan Richards,2 - Developing
+2024-07-16 13:04:27,2024-07-16 13:04:48,IP Address,139.78.244.32,100,21,True,2024-07-16 13:04:49,R_7EZem1x0W7p9odz,,,,,36.1021,-97.0636,anonymous,EN,Colin Rockholt,1 - Beginning
+2024-07-16 13:04:54,2024-07-16 13:05:09,IP Address,139.78.244.32,100,14,True,2024-07-16 13:05:09,R_3Jg1RYCTxR2BJIt,,,,,36.1021,-97.0636,anonymous,EN,Kurt Sewell,2 - Developing
+2024-07-16 13:05:14,2024-07-16 13:05:27,IP Address,139.78.244.32,100,12,True,2024-07-16 13:05:27,R_6Rn02QOpvmjVTCa,,,,,36.1021,-97.0636,anonymous,EN,Gus Smith,1 - Beginning
+2024-07-16 13:05:28,2024-07-16 13:05:51,IP Address,139.78.244.32,100,22,True,2024-07-16 13:05:51,R_3g1jApjLwZo8FuH,,,,,36.1021,-97.0636,anonymous,EN,Brenna Stewart,2 - Developing
+2024-07-16 13:05:53,2024-07-16 13:06:11,IP Address,139.78.244.32,100,18,True,2024-07-16 13:06:12,R_6KaaJpcnP2XoSMF,,,,,36.1021,-97.0636,anonymous,EN,Phillip Strachan,1 - Beginning
+2024-07-16 13:06:15,2024-07-16 13:06:30,IP Address,139.78.244.32,100,14,True,2024-07-16 13:06:30,R_1jx0KHix0HESBxf,,,,,36.1021,-97.0636,anonymous,EN,Bryan Struble,1 - Beginning
+2024-07-16 13:06:32,2024-07-16 13:06:53,IP Address,139.78.244.32,100,20,True,2024-07-16 13:06:54,R_6ddoHesv6Vi0Qw1,,,,,36.1021,-97.0636,anonymous,EN,Angel Trujillo,1 - Beginning
+2024-07-16 13:06:55,2024-07-16 13:07:14,IP Address,139.78.244.32,100,19,True,2024-07-16 13:07:15,R_6jP169R4HTvPgOA,,,,,36.1021,-97.0636,anonymous,EN,Miguel Vergara,2 - Developing
+2024-07-16 13:07:19,2024-07-16 13:07:39,IP Address,139.78.244.32,100,20,True,2024-07-16 13:07:40,R_6J91yx20HBSGnK8,,,,,36.1021,-97.0636,anonymous,EN,Johnny Williamson,2 - Developing
+2024-07-16 13:07:41,2024-07-16 13:07:57,IP Address,139.78.244.32,100,15,True,2024-07-16 13:07:57,R_1R8H5Xx0fl5khD0,,,,,36.1021,-97.0636,anonymous,EN,Jake Witcher,2 - Developing
+2024-07-16 13:07:58,2024-07-16 13:08:17,IP Address,139.78.244.32,100,18,True,2024-07-16 13:08:17,R_3ie5VfO9yq6PvFN,,,,,36.1021,-97.0636,anonymous,EN,Jarett Woodard,2 - Developing
+2024-07-16 13:08:21,2024-07-16 13:08:33,IP Address,139.78.244.32,100,11,True,2024-07-16 13:08:33,R_51AUa4QRFZJBUo6,,,,,36.1021,-97.0636,anonymous,EN,Logan Young,2 - Developing
+2024-07-16 13:08:38,2024-07-16 13:08:55,IP Address,139.78.244.32,100,17,True,2024-07-16 13:08:55,R_6Y9rgVoJXvAZsaj,,,,,36.1021,-97.0636,anonymous,EN,Karson Younger,1 - Beginning
+2024-07-16 13:09:00,2024-07-16 13:09:16,IP Address,139.78.244.32,100,15,True,2024-07-16 13:09:16,R_32zUjBGEcf9KR5j,,,,,36.1021,-97.0636,anonymous,EN,Gavin Zlatar,1 - Beginning
+2024-07-16 13:17:31,2024-07-16 13:17:38,IP Address,139.78.244.32,100,6,True,2024-07-16 13:17:39,R_7yM5WfpJUGekCit,,,,,36.1021,-97.0636,anonymous,EN,Fawaz Alroumi,1 - Beginning
+2024-07-16 13:19:58,2024-07-16 13:20:07,IP Address,139.78.244.32,100,8,True,2024-07-16 13:20:07,R_5CqaQLwKV161nrP,,,,,36.1021,-97.0636,anonymous,EN,Evan Burk,2 - Developing
