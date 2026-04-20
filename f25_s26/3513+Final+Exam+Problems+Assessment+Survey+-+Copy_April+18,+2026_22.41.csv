@@ -1,0 +1,51 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Q6_1,1a_1,1b_1
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,Enter the name of the student associated with the test problems. - Student 1,Ability to set up an engineering problem for mathematical analysis. - Student 1,Ability to apply complex mathematics to solve a problem. - Student 1
+"{""ImportId"":""startDate"",""timeZone"":""America/Denver""}","{""ImportId"":""endDate"",""timeZone"":""America/Denver""}","{""ImportId"":""status""}","{""ImportId"":""ipAddress""}","{""ImportId"":""progress""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""recordedDate"",""timeZone"":""America/Denver""}","{""ImportId"":""_recordId""}","{""ImportId"":""recipientLastName""}","{""ImportId"":""recipientFirstName""}","{""ImportId"":""recipientEmail""}","{""ImportId"":""externalDataReference""}","{""ImportId"":""locationLatitude""}","{""ImportId"":""locationLongitude""}","{""ImportId"":""distributionChannel""}","{""ImportId"":""userLanguage""}","{""ImportId"":""QID6_1""}","{""ImportId"":""QID3_1""}","{""ImportId"":""QID7_1""}"
+12/10/2025 6:07,12/10/2025 6:08,IP Address,104.151.158.225,20,29,FALSE,12/17/2025 6:13,R_7wTtcUjitpHxvFe,,,,,36.1021,-97.0636,anonymous,EN,,,
+12/17/2025 7:38,12/17/2025 7:38,IP Address,104.151.158.225,20,4,FALSE,12/24/2025 7:38,R_6n79HmcAEErvsu5,,,,,36.1021,-97.0636,anonymous,EN,,,
+12/17/2025 14:37,12/17/2025 15:15,IP Address,104.151.158.225,20,2306,FALSE,12/24/2025 15:15,R_1YJ6WsmhRTv8GbA,,,,,36.1021,-97.0636,anonymous,EN,,,
+4/18/2026 21:51,4/18/2026 21:52,IP Address,104.151.151.158,100,40,TRUE,4/18/2026 21:52,R_5uLzWxOU4eOBybD,,,,,36.1021,-97.0636,anonymous,EN,"Adamson, Grant",1 - Beginning,1 - Beginning
+4/18/2026 21:52,4/18/2026 21:52,IP Address,104.151.151.158,100,18,TRUE,4/18/2026 21:52,R_3ExRU8228pjyS8B,,,,,36.1021,-97.0636,anonymous,EN,"Almatar, Othman",4 - Exemplary,1 - Beginning
+4/18/2026 21:52,4/18/2026 21:53,IP Address,104.151.151.158,100,29,TRUE,4/18/2026 21:53,R_3sdlDh8qObtrWMs,,,,,36.1021,-97.0636,anonymous,EN,"Alsip, Drew",1 - Beginning,1 - Beginning
+4/18/2026 21:53,4/18/2026 21:54,IP Address,104.151.151.158,100,48,TRUE,4/18/2026 21:54,R_51ZMtirdPWsc69K,,,,,36.1021,-97.0636,anonymous,EN,"Ashwander, Daniel",4 - Exemplary,1 - Beginning
+4/18/2026 21:54,4/18/2026 21:54,IP Address,104.151.151.158,100,13,TRUE,4/18/2026 21:54,R_10Cbc9DhB226qsZ,,,,,36.1021,-97.0636,anonymous,EN,"Booth, Katie",3 - Proficient,1 - Beginning
+4/18/2026 21:54,4/18/2026 21:54,IP Address,104.151.151.158,100,16,TRUE,4/18/2026 21:54,R_3kB9HiF93hLqsYg,,,,,36.1021,-97.0636,anonymous,EN,"Bross, Brayden",4 - Exemplary,1 - Beginning
+4/18/2026 21:54,4/18/2026 21:54,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 21:54,R_1DzZ3uB5ZuT1aqy,,,,,36.1021,-97.0636,anonymous,EN,"Brown, Landon",4 - Exemplary,1 - Beginning
+4/18/2026 21:54,4/18/2026 21:55,IP Address,104.151.151.158,100,14,TRUE,4/18/2026 21:55,R_5tHFFE0ZK7t8enn,,,,,36.1021,-97.0636,anonymous,EN,"Cadena, Weston",1 - Beginning,1 - Beginning
+4/18/2026 21:55,4/18/2026 21:55,IP Address,104.151.151.158,100,15,TRUE,4/18/2026 21:55,R_5o8nanQDtnn0qIN,,,,,36.1021,-97.0636,anonymous,EN,"Crossland, Joel Crossland",4 - Exemplary,1 - Beginning
+4/18/2026 21:55,4/18/2026 21:55,IP Address,104.151.151.158,100,23,TRUE,4/18/2026 21:55,R_3R7nR2vzDgK8J6n,,,,,36.1021,-97.0636,anonymous,EN,"Day, Nick",4 - Exemplary,4 - Exemplary
+4/18/2026 21:55,4/18/2026 21:56,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 21:56,R_6qr5Sb9QrajXOPc,,,,,36.1021,-97.0636,anonymous,EN,"Doolabh, Kiaan",4 - Exemplary,1 - Beginning
+4/18/2026 21:56,4/18/2026 21:56,IP Address,104.151.151.158,100,17,TRUE,4/18/2026 21:56,R_1ZC7MxsHuqTj041,,,,,36.1021,-97.0636,anonymous,EN,"Downing, Joshua",4 - Exemplary,1 - Beginning
+4/18/2026 21:56,4/18/2026 21:56,IP Address,104.151.151.158,100,13,TRUE,4/18/2026 21:56,R_1qg4NAYxqHIHBD8,,,,,36.1021,-97.0636,anonymous,EN,"Erilla, Vince",3 - Proficient,1 - Beginning
+4/18/2026 21:56,4/18/2026 21:56,IP Address,104.151.151.158,100,13,TRUE,4/18/2026 21:57,R_3huzWTZlzApvPA1,,,,,36.1021,-97.0636,anonymous,EN,"Fitzgerald, Terrance",4 - Exemplary,1 - Beginning
+4/18/2026 21:57,4/18/2026 21:57,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 21:57,R_6hYeQTUedPQp0Lz,,,,,36.1021,-97.0636,anonymous,EN,"Francis, Zane",4 - Exemplary,1 - Beginning
+4/18/2026 21:57,4/18/2026 21:57,IP Address,104.151.151.158,100,16,TRUE,4/18/2026 21:57,R_6YLnMOym2WY2shJ,,,,,36.1021,-97.0636,anonymous,EN,"Hackler, Jordan",1 - Beginning,1 - Beginning
+4/18/2026 21:57,4/18/2026 21:58,IP Address,104.151.151.158,100,42,TRUE,4/18/2026 21:58,R_6qm6erKKhmXcwKt,,,,,36.1021,-97.0636,anonymous,EN,"Kamplain, Max",1 - Beginning,1 - Beginning
+4/18/2026 21:58,4/18/2026 21:58,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 21:58,R_33BkZYT6E2N9zzl,,,,,36.1021,-97.0636,anonymous,EN,"Khawajah, Ahamad",1 - Beginning,1 - Beginning
+4/18/2026 21:58,4/18/2026 21:58,IP Address,104.151.151.158,100,14,TRUE,4/18/2026 21:58,R_64wV58Y4tNgrmkq,,,,,36.1021,-97.0636,anonymous,EN,"Kravchuk, Emelia",4 - Exemplary,1 - Beginning
+4/18/2026 21:58,4/18/2026 21:59,IP Address,104.151.151.158,100,6,TRUE,4/18/2026 21:59,R_68YR6LRil7q4g5X,,,,,36.1021,-97.0636,anonymous,EN,"Kring, Carson",4 - Exemplary,1 - Beginning
+4/18/2026 21:59,4/18/2026 21:59,IP Address,104.151.151.158,100,10,TRUE,4/18/2026 21:59,R_5NOfy4dOuuKkoBr,,,,,36.1021,-97.0636,anonymous,EN,"Madole, Klayton",4 - Exemplary,1 - Beginning
+4/18/2026 21:59,4/18/2026 21:59,IP Address,104.151.151.158,100,10,TRUE,4/18/2026 21:59,R_7n7vNBL9xZ3djGh,,,,,36.1021,-97.0636,anonymous,EN,"Matin, Jamil",1 - Beginning,1 - Beginning
+4/18/2026 21:59,4/18/2026 21:59,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 21:59,R_5NX9GjQybgr3K7r,,,,,36.1021,-97.0636,anonymous,EN,"Mcgoffin, Seth",4 - Exemplary,1 - Beginning
+4/18/2026 21:59,4/18/2026 22:00,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 22:00,R_7jZIF9Nr24AxVLx,,,,,36.1021,-97.0636,anonymous,EN,"Nguyen, Jimmy",4 - Exemplary,1 - Beginning
+4/18/2026 22:00,4/18/2026 22:00,IP Address,104.151.151.158,100,10,TRUE,4/18/2026 22:00,R_1JmyG10RSfOYrtb,,,,,36.1021,-97.0636,anonymous,EN,"Nithianandan, Aek",4 - Exemplary,1 - Beginning
+4/18/2026 22:00,4/18/2026 22:00,IP Address,104.151.151.158,100,21,TRUE,4/18/2026 22:00,R_5QSITRYpDjCYvjZ,,,,,36.1021,-97.0636,anonymous,EN,"Parsley, Thomas",4 - Exemplary,1 - Beginning
+4/18/2026 22:00,4/18/2026 22:01,IP Address,104.151.151.158,100,22,TRUE,4/18/2026 22:01,R_60CMMCvjFMAvcT7,,,,,36.1021,-97.0636,anonymous,EN,"Pierce, Luke",4 - Exemplary,1 - Beginning
+4/18/2026 22:01,4/18/2026 22:01,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 22:01,R_6k8dimxqZ84TVN7,,,,,36.1021,-97.0636,anonymous,EN,"Platon, Nick",4 - Exemplary,4 - Exemplary
+4/18/2026 22:01,4/18/2026 22:01,IP Address,104.151.151.158,100,22,TRUE,4/18/2026 22:02,R_3fQHXsg9gVgIycx,,,,,36.1021,-97.0636,anonymous,EN,"Platon, Nick",4 - Exemplary,4 - Exemplary
+4/18/2026 22:02,4/18/2026 22:02,IP Address,104.151.151.158,100,18,TRUE,4/18/2026 22:02,R_5C3N6jB7mZLGkOB,,,,,36.1021,-97.0636,anonymous,EN,"Rhodes, Kaden",4 - Exemplary,1 - Beginning
+4/18/2026 22:02,4/18/2026 22:02,IP Address,104.151.151.158,100,20,TRUE,4/18/2026 22:02,R_53iazLbkIJjnG4p,,,,,36.1021,-97.0636,anonymous,EN,"Rojas, Jose",4 - Exemplary,1 - Beginning
+4/18/2026 22:03,4/18/2026 22:03,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 22:03,R_5eEqWs3FRVicGDF,,,,,36.1021,-97.0636,anonymous,EN,"Saenz, Erica",1 - Beginning,1 - Beginning
+4/18/2026 22:03,4/18/2026 22:03,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 22:03,R_6Gy6zfRIyzToTg5,,,,,36.1021,-97.0636,anonymous,EN,"Sallee, Lance",4 - Exemplary,2 - Developing
+4/18/2026 22:03,4/18/2026 22:03,IP Address,104.151.151.158,100,19,TRUE,4/18/2026 22:03,R_6o7M2soRr8uxebs,,,,,36.1021,-97.0636,anonymous,EN,"Salmans, Emily",1 - Beginning,1 - Beginning
+4/18/2026 22:03,4/18/2026 22:04,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 22:04,R_391k3imCAdLBvJ8,,,,,36.1021,-97.0636,anonymous,EN,"Schultz, Landon",3 - Proficient,1 - Beginning
+4/18/2026 22:04,4/18/2026 22:04,IP Address,104.151.151.158,100,10,TRUE,4/18/2026 22:04,R_3evcysWW4TdjZlL,,,,,36.1021,-97.0636,anonymous,EN,"Smith, Michael",1 - Beginning,1 - Beginning
+4/18/2026 22:04,4/18/2026 22:04,IP Address,104.151.151.158,100,14,TRUE,4/18/2026 22:04,R_3mKRThuob1FkFg2,,,,,36.1021,-97.0636,anonymous,EN,"Suarez, Carlos",4 - Exemplary,1 - Beginning
+4/18/2026 22:04,4/18/2026 22:04,IP Address,104.151.151.158,100,10,TRUE,4/18/2026 22:04,R_3CZNSwG8s4Vbwv2,,,,,36.1021,-97.0636,anonymous,EN,"Summers, Brady",1 - Beginning,1 - Beginning
+4/18/2026 22:05,4/18/2026 22:06,IP Address,104.151.151.158,100,28,TRUE,4/18/2026 22:06,R_6jx209e6jDx5uSZ,,,,,36.1021,-97.0636,anonymous,EN,"Taylor, Darion",1 - Beginning,1 - Beginning
+4/18/2026 22:06,4/18/2026 22:06,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 22:06,R_6tKEvVKfod863kb,,,,,36.1021,-97.0636,anonymous,EN,"Taylor, Hayden",1 - Beginning,1 - Beginning
+4/18/2026 22:06,4/18/2026 22:06,IP Address,104.151.151.158,100,20,TRUE,4/18/2026 22:06,R_5dE7kudqENcmsPP,,,,,36.1021,-97.0636,anonymous,EN,"Trast, Larson",3 - Proficient,1 - Beginning
+4/18/2026 22:06,4/18/2026 22:06,IP Address,104.151.151.158,100,7,TRUE,4/18/2026 22:06,R_3smH6IPyob3ODmV,,,,,36.1021,-97.0636,anonymous,EN,"Turnbaugh, Nathan",4 - Exemplary,1 - Beginning
+4/18/2026 22:07,4/18/2026 22:07,IP Address,104.151.151.158,100,14,TRUE,4/18/2026 22:07,R_34Eolrfbs4QnQKl,,,,,36.1021,-97.0636,anonymous,EN,"Varghese, Nathan",4 - Exemplary,1 - Beginning
+4/18/2026 22:07,4/18/2026 22:07,IP Address,104.151.151.158,100,11,TRUE,4/18/2026 22:07,R_7fTvbxy8G47tKgf,,,,,36.1021,-97.0636,anonymous,EN,"Wickham, Trent",4 - Exemplary,1 - Beginning
+4/18/2026 22:07,4/18/2026 22:07,IP Address,104.151.151.158,100,12,TRUE,4/18/2026 22:07,R_57OqFePcrJ31vo7,,,,,36.1021,-97.0636,anonymous,EN,"Yates, Lily",1 - Beginning,1 - Beginning
